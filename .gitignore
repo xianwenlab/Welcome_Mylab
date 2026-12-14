@@ -1,0 +1,8 @@
+node_modules/
+dist/
+课题组网站-源码.zip
+hero-*.png
+team-*.png
+news-*.png
+*.tsbuildinfo
+.DS_Store

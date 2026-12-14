@@ -1,0 +1,382 @@
+{
+  "groupInfo": {
+    "name": "叶先文课题组",
+    "nameEn": "Xianwen Ye Research Group",
+    "university": "江西中医药大学",
+    "department": "药剂学教研室",
+    "slogan": "传承本草精髓 · 探究复方奥秘 · 创新中药药剂",
+    "intro": "课题组依托江西中医药大学药剂学教研室，聚焦中药复方配伍、中药炮制原理与中药药剂研究，综合运用网络药理学、色谱-质谱联用分析、分子对接与实验验证等方法，系统揭示中药复方的药效物质基础与作用机制，并探索中药来源功能材料的创新应用。课题组招收中药学硕士研究生，研究成果发表于国内外多篇学术期刊。",
+    "address": "",
+    "email": "yexianwen@jxutcm.edu.cn"
+  },
+  "pi": {
+    "name": "叶先文",
+    "role": "课题组长",
+    "title": "硕士生导师",
+    "email": "",
+    "orcid": "https://orcid.org/0000-0003-0622-6951",
+    "cnki": "https://kns.cnki.net/kcms2/author/detail?v=fuUaAWn00TrHyA29aD83sq_v0a351IZNiFMkMRb4Of7w6yc8kiYbf6Znrf80gxixshGy2I2GbZdA4hiE_IWnxgaXhZ6zMcFW0F15JSd48Kmcxp5OswlFSA==&uniplatform=NZKPT",
+    "research": "药剂学教研室，硕士生导师。主要研究方向为中药复方配伍与网络药理学、中药炮制原理与药效物质基础、中药药剂学。招收中药学硕士研究生。",
+    "avatar": "pi-avatar.png"
+  },
+  "members": [
+    {
+      "name": "夏靓婧",
+      "role": "硕士生",
+      "research": "香港浸会大学（中医药学院）2024级 药物发现（中医现代化）硕士"
+    },
+    {
+      "name": "王慧婷",
+      "role": "硕士生",
+      "research": "江西中医药大学 2025级 中药学硕士"
+    },
+    {
+      "name": "聂瑀茜",
+      "role": "硕士生",
+      "research": "江西中医药大学 2026级 中药学硕士"
+    }
+  ],
+  "researchDirections": [
+    {
+      "title": "中药药效物质基础与作用机制",
+      "description": "围绕中药复方配伍与炮制原理，综合运用网络药理学、色谱-质谱联用、分子对接与实验验证等方法，系统揭示中药防治疾病的药效物质基础与作用机制，阐明炮制增效减毒的科学内涵，为临床合理用药提供依据。",
+      "keywords": [
+        "药效物质基础",
+        "复方配伍",
+        "炮制原理",
+        "作用机制"
+      ]
+    },
+    {
+      "title": "中药药剂与功能性材料",
+      "description": "开展中药小分子超分子自组装、新型药物递送体系与中药来源功能性材料研究，探索自组装机制及其在抗菌修复、缓控释制剂等方向的创新应用，推动中药药剂的现代化发展。",
+      "keywords": [
+        "超分子自组装",
+        "药物递送",
+        "功能材料",
+        "缓控释"
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "year": 2026,
+      "authors": "Li, Chunshuai; Ye, Xianwen; Wang, Yujie; Zhao, Chongjun; Xu, Xinfang; Li, Xiangri",
+      "title": "Chemical Composition, Antioxidant Activity, and the Predicted Anti-Aging Mechanisms of Lotus Seed Coat: Evidence From the Caenorhabditis elegans Model and Network Pharmacology",
+      "venue": "International Journal of Pharmacology",
+      "link": "https://doi.org/10.31083/IJP46482"
+    },
+    {
+      "year": 2026,
+      "authors": "Bai, Yuying; Guo, Mingxue; Xu, Wenshu; Zhang, Yaqi; Song, Yueqin; Gao, Xufei; Ye, Xianwen; Xu, Hui",
+      "title": "Double network toughening strategy of thermo-sensitive hydrogel based on high physical entanglement and its application in multi-modal antibacterial wound healing",
+      "venue": "Applied Materials Today",
+      "link": "https://doi.org/10.1016/J.APMT.2026.103304"
+    },
+    {
+      "year": 2026,
+      "authors": "Xiong, Yaokun; Chen, Ying; Zhong, Lan; Wang, Junjun; Wang, Yanhao; Zhang, Haolang; Ye, Xietao; Ye, Xianwen; Chen, Yuhuan",
+      "title": "Impact of microwave drying at different powers on the drying kinetics, physicochemical properties, and flavor attributes of Aurantii fructus",
+      "venue": "LWT - Food Science and Technology",
+      "link": "https://doi.org/10.1016/J.LWT.2026.119633"
+    },
+    {
+      "year": 2026,
+      "authors": "Yan, Z.-J.; Song, F.-Y.; Xu, W.-H.; Fan, K.-Q.; Zhao, P.-Y.; Tong, M.; Yu, C.; Kong, S.; Chen, T.; Ye, X.-W.; Xia, L.-J.",
+      "title": "Probiotics use environmentally friendly calcium lignosulfonate as an energy source to MICP-acting on concrete and soil remediation",
+      "venue": "Frontiers in Microbiology",
+      "link": "https://doi.org/10.3389/fmicb.2026.1826075"
+    },
+    {
+      "year": 2026,
+      "authors": "Wang, Hui-ting; Shi, Kun; Ye, Xie-tao; Xiong, Yao-kun; Han, Fei; Zhong, Wei-hong; Pan, Xiao-jun*; Ye, Xianwen*",
+      "title": "Research Hotspots and Evolutionary Trends in Talent Cultivation for Chinese Materia Medica: A Bibliometric Analysis (2017–2026)",
+      "venue": "Journal of Medical Management Research",
+      "link": "https://doi.org/10.69638/20271208JMMR"
+    },
+    {
+      "year": 2025,
+      "authors": "Ye, Xian-Wen; Zhang, Hai-Xia; Li, Qian; Li, Chun-Shuai; Zhao, Chong-Jun; Xia, Liang-Jing; Ren, Hong-Min; Wang, Xu-Xing; Yang, Chao; Wang, Yu-Jie; Jiang, Shui-Lan; Xu, Xin-Fang; Li, Xiang-Ri",
+      "title": "Scientometric analysis and historical review of diabetic encephalopathy research: Trends and hotspots (2004-2023)",
+      "venue": "World Journal of Diabetes",
+      "link": "https://doi.org/10.4239/WJD.V16.I5.91200"
+    },
+    {
+      "year": 2025,
+      "authors": "王璇;叶先文;任洪民;范琦琦;刘艺淇;王煜杰;姜水蓝;杨超;赵崇军;李向日",
+      "title": "基于斑马鱼幼鱼模型士的宁肝毒性评价及机制探讨",
+      "venue": "中草药",
+      "link": "https://kns.cnki.net/kcms2/article/abstract?v=fuUaAWn00TouF8JvBqD2UEAXgW41-pYgFtRKPCVV9o6_tc6uEAxljm9GyY8yqu4wPsnCZTn8iPe84d2E8BgzmrWFkDN9MpZwj1miQ6wULIh84-JDxsKkv5RRvwpsTh5MIWZ0dXA8GM6HFvETD3yVNpvPaaXZJAi9nsaPe79HCJdgUNHkGkr_Mni6HcJ9XWYk"
+    },
+    {
+      "year": 2024,
+      "authors": "陈加富;叶先文;张海霞;李千;任洪民;王旭星;程水清;王璇;文佳;徐新房",
+      "title": "基于R语言数据挖掘分析中医治疗糖尿病脑病用药规律",
+      "venue": "中国中医药图书情报杂志",
+      "link": "https://kns.cnki.net/kcms2/article/abstract?v=fuUaAWn00ToS08GC8vbQ2LFXFK09aAgjH6578mi5fOJIZLB-OqHhWEvAfawKYzzCwx5g22rriiTU8n2WKQ-_AlO8648jvxpLjLzn182g7LPCctE92glzNYF8-eQcK2Jzo-p2AkiCUlq5ZV0TL0wcQ3RJ66pDP0WKRvUfrXsUgJYETlvE0PxfrB27oNbeflej"
+    },
+    {
+      "year": 2024,
+      "authors": "程水清;叶先文;徐新房;文佳;潘美芳;高欣宇;王旭星;任洪民;李千;张海霞;李向日",
+      "title": "玄参净制去芦的必要性研究",
+      "venue": "世界中医药",
+      "link": "https://link.cnki.net/urlid/11.5529.R.20240801.0856.002"
+    },
+    {
+      "year": 2024,
+      "authors": "王旭星;文佳;张英;程水清;徐新房;叶先文;李向日",
+      "title": "肉苁蓉酒炖前后成分及药效比较研究",
+      "venue": "中草药",
+      "link": "https://kns.cnki.net/kcms2/article/abstract?v=fuUaAWn00ToB1Mr6nVVfkIdwje43hn-mEPKKsEg7b5G9ajZ4ijmmFEpmXxLkAocqwt2jLcob5o9uQ9cMIgo_1LPUtgr24a7HEWPigTG7Q1Fn1DlHedCn4-5oXgUrw0J5DeElisQwE9uk_JcMRL9Odp5V7ps5FGeDVwGFuWIgd_yaa5uBh1eY905f8TF6AVK4"
+    },
+    {
+      "year": 2023,
+      "authors": "Yan, Z.; Xia, L.; Xu, X.; Ma, B.; Yuan, X.; Yang, K.; Li, K.; Ye, X.; Zhang, L.; Chen, T.",
+      "title": "Exploring calcium channel blocker as a candidate drug for Pseudomonas aeruginosa through network pharmacology and experimental validation",
+      "venue": "Chemical Biology and Drug Design",
+      "link": "https://doi.org/10.1111/cbdd.14322"
+    },
+    {
+      "year": 2023,
+      "authors": "Ye, X.-W.; Liu, M.-N.; Wang, X.; Cheng, S.-Q.; Li, C.-S.; Bai, Y.-Y.; Yang, L.-L.; Wang, X.-X.; Wen, J.; Xu, W.-J.; Zhang, S.-Y.; Xu, X.-F.; Li, X.-R.",
+      "title": "Exploring the common pathogenesis of Alzheimer’s disease and type 2 diabetes mellitus via microarray data analysis",
+      "venue": "Frontiers in Aging Neuroscience",
+      "link": "https://doi.org/10.3389/fnagi.2023.1071391"
+    },
+    {
+      "year": 2023,
+      "authors": "Liu, Mengnan; Ye, Xianwen; Zhang, Shuyan; Cheng, Shuiqing; Xu, Wenjuan; Wang, Xuan; Wen, Jia; Li, Chunshuai; Yang, Linlin; Xu, Xinfang; Li, Xiangri",
+      "title": "Homotherapy for heteropathy of Alzheimer's disease and anemia through reducing the expression of toll-like receptor and TNF by steamed Panax notoginseng",
+      "venue": "Biomedicine & Pharmacotherapy",
+      "link": "https://doi.org/10.1016/J.BIOPHA.2023.115075"
+    },
+    {
+      "year": 2023,
+      "authors": "Ye, X.-W.; Li, C.-S.; Zhang, H.-X.; Li, Q.; Cheng, S.-Q.; Wen, J.; Wang, X.; Ren, H.-M.; Xia, L.-J.; Wang, X.-X.; Xu, X.-F.; Li, X.-R.",
+      "title": "Saponins of ginseng products: a review of their transformation in processing",
+      "venue": "Frontiers in Pharmacology",
+      "link": "https://doi.org/10.3389/fphar.2023.1177819"
+    },
+    {
+      "year": 2023,
+      "authors": "Ye, X.; Zhang, H.; Li, Q.; Ren, H.; Xu, X.; Li, X.",
+      "title": "Structural-Activity Relationship of Rare Ginsenosides from Red Ginseng in the Treatment of Alzheimer’s Disease",
+      "venue": "International Journal of Molecular Sciences",
+      "link": "https://doi.org/10.3390/ijms24108625"
+    },
+    {
+      "year": 2023,
+      "authors": "Li, Z.; Fan, Q.; Chen, M.; Dong, Y.; Li, F.; Wang, M.; Gu, Y.; Guo, S.; Ye, X.; Wu, J.; Dai, S.; Lin, R.; Zhao, C.",
+      "title": "The interaction between polyphyllin I and SQLE protein induces hepatotoxicity through SREBP-2/HMGCR/SQLE/LSS pathway",
+      "venue": "Journal of Pharmaceutical Analysis",
+      "link": "https://doi.org/10.1016/j.jpha.2022.11.005"
+    },
+    {
+      "year": 2023,
+      "authors": "李春帅;徐文娟;叶先文;王璇;程水清;文佳;张姝妍;杨琳琳;田雅莉;徐新房;李向日",
+      "title": "基于分子网络图结合液质联用技术的莲子皮中生物碱类成分分析及含量测定",
+      "venue": "中国现代中药",
+      "link": "https://link.cnki.net/doi/10.13313/j.issn.1673-4890.20220510004"
+    },
+    {
+      "year": 2023,
+      "authors": "黄敏;叶先文;张金莲;邓亚羚;谢亚婷;张涛;刘明贵;徐葱茏",
+      "title": "江西特产中药茶芎研究进展及其质量标志物预测分析",
+      "venue": "世界中医药",
+      "link": "https://link.cnki.net/urlid/11.5529.R.20230620.0910.002"
+    },
+    {
+      "year": 2023,
+      "authors": "程水清;高岩;贾天颖;徐新房;叶先文;任洪民;文佳;王旭星;李千;张海霞;李向日",
+      "title": "重楼产地加工及切制工艺研究",
+      "venue": "中华中医药杂志",
+      "link": "https://kns.cnki.net/kcms2/article/abstract?v=fuUaAWn00TprU86Ic9cUE9DMVMAuPdSRhHRm8latq3NpP8CPPXLntj7JbXPRQmtCY6Ey9QD49PqDlRJoru_nq4dLR9449COTomwmq8B8gtdV5gCd0W2FxTRzx1QamYMqykT0TxNDPvt2b7KF8PuKEnQOM6rwAFWMP1AcbOHZyPdVrlSszXy5wFRKDXMgmFs1"
+    },
+    {
+      "year": 2022,
+      "authors": "Ye, X.-W.; Wang, H.-L.; Cheng, S.-Q.; Xia, L.-J.; Xu, X.-F.; Li, X.-R.",
+      "title": "Network Pharmacology-Based Strategy to Investigate the Pharmacologic Mechanisms of Coptidis Rhizoma for the Treatment of Alzheimer's Disease",
+      "venue": "Frontiers in Aging Neuroscience",
+      "link": "https://doi.org/10.3389/fnagi.2022.890046"
+    },
+    {
+      "year": 2022,
+      "authors": "Xia, L.-J.; Zhang, L.-M.; Yang, K.; Chen, T.; Ye, X.-W.; Yan, Z.-J.",
+      "title": "The Pharmacological Mechanism of Xiyanping Injection for the Treatment of Novel Coronavirus Pneumonia (COVID-19): Based on Network Pharmacology Strategy",
+      "venue": "Evidence Based Complementary and Alternative Medicine",
+      "link": "https://doi.org/10.1155/2022/9152201"
+    },
+    {
+      "year": 2022,
+      "authors": "李春帅;辛洁萍;王海丽;徐文娟;宋肖桦;叶先文;张海霞;李千;李向日",
+      "title": "乌梅炒炭前后化学成分与药效变化及其炒炭止血原理研究",
+      "venue": "中草药",
+      "link": "https://link.cnki.net/urlid/12.1108.R.20221209.1242.001"
+    },
+    {
+      "year": 2022,
+      "authors": "万全;邓亚羚;叶先文;刘敏敏;刘颖;黄敏;张涛;谢亚婷;张金莲",
+      "title": "关于“师承+院校”对中药人才培养影响的研究进展",
+      "venue": "高教学刊",
+      "link": "https://link.cnki.net/doi/10.19980/j.CN23-1593/G4.2022.04.038"
+    },
+    {
+      "year": 2022,
+      "authors": "张涛;邓亚羚;陈西勇;叶先文;刘敏敏;谢亚婷;刘颖;黄敏;万全;张青;姚方程;张金莲",
+      "title": "基于HS-GC-MS考察建昌帮炆法对何首乌气味形成的影响",
+      "venue": "中国实验方剂学杂志",
+      "link": "https://link.cnki.net/doi/10.13422/j.cnki.syfjx.20211857"
+    },
+    {
+      "year": 2022,
+      "authors": "叶先文;张金莲;邓亚羚;刘敏敏;刘颖;夏澜婷;任洪民;李安全;叶嘉丽",
+      "title": "基于网络药理学研究苦参治疗COVID-19的作用机制",
+      "venue": "中成药",
+      "link": "https://kns.cnki.net/kcms2/article/abstract?v=fuUaAWn00TpGCiUoqwQ_TX5vKlC2951RTT0xHMDm2Fq90kq6O1HbDbu8VqbimqkXZ4qvFMnD_gT3CO5t_LFkSR90MynAXHgQxE1RHeAaFNlur3Ne-rGW89UhrgXE2ycun4PbRfwpEWWlUBRljRHdT-hafqgYm7xHtr2lniNXbWN7ULrGy4iSsF8HBkqIf9GI"
+    },
+    {
+      "year": 2022,
+      "authors": "谢亚婷;叶先文;张金莲;黄敏;张涛;万全;刘颖;刘敏敏;易海燕;康爱圆",
+      "title": "基于颜色量化与HS-GC-MS技术探讨白芍炮制前后成分、颜色变化",
+      "venue": "时珍国医国药",
+      "link": "https://kns.cnki.net/kcms2/article/abstract?v=fuUaAWn00Tq0pr0UM55o2dGnQEnU7wSpBVLgEd9iJ_9DBmzbe9SZ0aSTxnO13wKgvQ_3ewV2JzCUiq02mzyI_rwnUCEU__tTm4BBmCWcpYbF6uwe9PuUD7HgJXlg2yPpXXJYdK2q-mM7ZvtQZTKWj5Tz4xc1uIAgunDCLkTYb6YzKOtgkyG8tZ7ZPFHcxG4B"
+    },
+    {
+      "year": 2022,
+      "authors": "谢亚婷;叶先文;张金莲;邓亚羚;万全;刘敏敏;刘颖;张涛;黄敏;席嘉禾;陈宇帆",
+      "title": "湿阻中焦动物模型及其评价指标的建立研究进展",
+      "venue": "亚太传统医药",
+      "link": "https://kns.cnki.net/kcms2/article/abstract?v=fuUaAWn00TroyLeFF0DI02XNDoCfZUFQ4yMro18dAzWLNKIqH05n1Od6w1LL7fkQ2lz0coorT27KH_lPdSq924OoYbDHarLA_DYA8x-hW_2DFs-WUpRJP6X0mWOUluzWBqKMUkzbX34xp0w8QJ195Q4DXkv084FXBhWhEBX7qCB9xbmpQ3PSMfhuEa00Eik0"
+    },
+    {
+      "year": 2022,
+      "authors": "叶先文;李向日",
+      "title": "菟丝子炮制品怎么选",
+      "venue": "健康报",
+      "link": "https://link.cnki.net/doi/10.28415/n.cnki.njika.2022.000860"
+    },
+    {
+      "year": 2022,
+      "authors": "王旭星;贾天颖;杨成金;文佳;徐新房;苏钛;叶先文;程水清;王璇;李向日",
+      "title": "重楼2种基原植物不同部位中9个皂苷含量比较",
+      "venue": "中国现代中药",
+      "link": "https://link.cnki.net/doi/10.13313/j.issn.1673-4890.20220409002"
+    },
+    {
+      "year": 2021,
+      "authors": "Xie, Y.; Liu, Y.; Zheng, P.; Zhang, T.; Ye, X.; Liu, M.; Huang, M.; Wan, Q.; Zhang, J.",
+      "title": "Based on UPLC-Q-TOF-MS/MS, Systematic Network Pharmacology, and Molecular Docking to Explore the Potential Mechanism of Fructus Aurantii for Major Depression Disorder",
+      "venue": "Evidence Based Complementary and Alternative Medicine",
+      "link": "https://doi.org/10.1155/2021/6486287"
+    },
+    {
+      "year": 2021,
+      "authors": "Deng, Y.; Ye, X.; Chen, Y.; Ren, H.; Xia, L.; Liu, Y.; Liu, M.; Liu, H.; Zhang, H.; Wang, K.; Zhang, J.; Zhang, Z.",
+      "title": "Chemical Characteristics of Platycodon grandiflorum and its Mechanism in Lung Cancer Treatment",
+      "venue": "Frontiers in Pharmacology",
+      "link": "https://doi.org/10.3389/fphar.2020.609825"
+    },
+    {
+      "year": 2021,
+      "authors": "Ye, Xian-wen; Deng, Ya-ling; Zhang, Xia; Liu, Min-min; Liu, Ying; Xie, Ya-ting; Wan, Quan; Huang, Min; Zhang, Tao; Xi, Jia-he; Zhang, Jin-lian",
+      "title": "Study on the mechanism of treating COVID-19 with Shenqi Wan based on network pharmacology",
+      "venue": "Drug Development and Industrial Pharmacy",
+      "link": "https://doi.org/10.1080/03639045.2021.1989453"
+    },
+    {
+      "year": 2021,
+      "authors": "邓亚羚;夏澜婷;张金莲;任洪民;叶先文;张琪;刘颖;刘敏敏;王楷睿;席嘉禾",
+      "title": "“建昌帮”传统特色炮制煨附片对脾肾阳虚大鼠胃肠功能的影响",
+      "venue": "时珍国医国药",
+      "link": "https://kns.cnki.net/kcms2/article/abstract?v=fuUaAWn00TpkqPV-_nIPbrPSMviD8EvwQgUfywyXIxRj-fuf3lby1Tg8tgIauWNjPFPXZN1qFyZc0SExWjgc9F8Zfy1hZSsPpXvORGf5EiHB-rRvGMjVfndYPm5Y7HwGPJvnrlQU5n2ZMKc-dwnKxvTPucXZ2au2XhLDgg8s9W4veTmFKjg38_anuxwCWC-f"
+    },
+    {
+      "year": 2021,
+      "authors": "叶先文;夏澜婷;张金莲;任洪民;邓亚羚;刘敏敏;刘颖;席嘉禾",
+      "title": "基于UPLC-Q-TOF-MS/MS“建昌帮”煨附片炮制前后化学成分差异研究",
+      "venue": "时珍国医国药",
+      "link": "https://kns.cnki.net/kcms2/article/abstract?v=fuUaAWn00TpbZTF288y2p0ZrvVmHHM9mLt9dyFAE4cjensaa4kDmUw6yzCOtL3bkxB80b54kOvbMdGX-eDOjT07akkYQ1D0I9Q6n3Ths8RnVIBWhIfEQy1qKg4524p2OB52M9pU1A3_TpDN2J49mCvh4Kf-MfbqlwIcOfxuO202aFEjamR5-0SBX2IYvllbI"
+    },
+    {
+      "year": 2021,
+      "authors": "任洪民;张金莲;邓亚羚;叶先文;夏澜婷;刘敏敏;刘颖;陈媛;张琪;王婷",
+      "title": "基于UPLC-Q-TOF-MS的多花黄精酒制前后化学成分分析",
+      "venue": "中国实验方剂学杂志",
+      "link": "https://link.cnki.net/doi/10.13422/j.cnki.syfjx.20202147"
+    },
+    {
+      "year": 2021,
+      "authors": "叶先文;邓亚羚;任洪民;夏澜婷;杨明;陈宇帆;张金莲;余亦婷",
+      "title": "基于网络药理学探讨白芍治疗贫血的机制",
+      "venue": "中成药",
+      "link": "https://link.cnki.net/urlid/31.1368.R.20200609.1043.002"
+    },
+    {
+      "year": 2021,
+      "authors": "邓亚羚;叶先文;刘敏敏;刘颖;万全;黄敏;谢亚婷;张涛;刘海萍;张忠伟;张金莲",
+      "title": "药食同源桔梗和百合配伍治疗肺炎的作用机制研究",
+      "venue": "中国中药杂志",
+      "link": "https://link.cnki.net/doi/10.19540/j.cnki.cjcmm.20201214.401"
+    },
+    {
+      "year": 2021,
+      "authors": "张金莲;叶先文;任洪民;刘敏敏;陈媛;陈宇帆;夏澜婷;刘颖;易海燕",
+      "title": "黄精多糖提取工艺及调节糖代谢活性机制研究进展",
+      "venue": "江西中医药",
+      "link": "https://kns.cnki.net/kcms2/article/abstract?v=fuUaAWn00Tq_-fe6cov4qcF4dxdiLf5W_7ZgHsfOcP5Iji6DMn0AjqsST1C939Yv1xbueK1x80cJ1ISzH0zvHcKxRIYgzRFaEyJcZBJRKIClidujAtFQzi_u3AkiyiHr6DpnUtaxctP1Gfu5kticcOYogvbxiaYHhajiX3SZnvC9KG1PnMgU6p6lql53lPRb"
+    },
+    {
+      "year": 2021,
+      "authors": "刘颖;张金莲;邓亚羚;任洪民;夏澜婷;刘敏敏;叶先文;李湘云",
+      "title": "黄芪多糖提取、分离纯化及其药理作用研究进展",
+      "venue": "中华中医药杂志",
+      "link": "https://kns.cnki.net/kcms2/article/abstract?v=fuUaAWn00TrY6dasu0MH49OrNhFFM8RKJcSx84UakplOWTZEo_OpqJmtoYcmcaKC4MXK4Gc0pZsqIi8HGmugOvHhMTtz8ie_3F7jSu2qYddAymT4xbqwviX08Tn5ov--MbtDuos2YSOGgn544gOq2UQjIKCTuHMXLfOsXhpdrN4tX0F3z4YyCwa6LKTFjojJ"
+    },
+    {
+      "year": 2020,
+      "authors": "Deng, Y.; Ren, H.; Ye, X.; Xia, L.; Liu, M.; Liu, Y.; Yang, M.; Yang, S.; Ye, X.; Zhang, J.",
+      "title": "Integrated Phytochemical Analysis Based on UPLC-Q-TOF-MS/MS, Network Pharmacology, and Experiment Verification to Explore the Potential Mechanism of Platycodon grandiflorum for Chronic Bronchitis",
+      "venue": "Frontiers in Pharmacology",
+      "link": "https://doi.org/10.3389/fphar.2020.564131"
+    },
+    {
+      "year": 2020,
+      "authors": "Ye, X.-W.; Deng, Y.-L.; Xia, L.-T.; Ren, H.-M.; Zhang, J.-L.",
+      "title": "Uncovering the mechanism of the effects of paeoniae radix alba on iron-deficiency anaemia through a network pharmacologybased strategy",
+      "venue": "BMC Complementary Medicine and Therapies",
+      "link": "https://doi.org/10.1186/s12906-020-02925-4"
+    },
+    {
+      "year": 2020,
+      "authors": "邓亚羚;任洪民;叶先文;夏澜婷;祝婧;于欢;张普照;杨明;张金莲;徐松兵",
+      "title": "桔梗的炮制历史沿革、化学成分及药理作用研究进展",
+      "venue": "中国实验方剂学杂志",
+      "link": "https://link.cnki.net/doi/10.13422/j.cnki.syfjx.20191946"
+    },
+    {
+      "year": 2020,
+      "authors": "叶先文;夏澜婷;任洪民;邓亚羚;杨明;张金莲;陈旭;刘海萍;张琪",
+      "title": "白芍炮制的历史沿革及化学成分、药理作用研究进展",
+      "venue": "中草药",
+      "link": "https://link.cnki.net/urlid/12.1108.R.20200402.1026.005"
+    },
+    {
+      "year": 2020,
+      "authors": "占丽丽;叶先文;张敏;蒙昌露;陈杰;李诒光",
+      "title": "紫珠属植物化学成分及药理活性研究进展",
+      "venue": "江西中医药",
+      "link": "https://kns.cnki.net/kcms2/article/abstract?v=fuUaAWn00ToP2Lget4yYwMkZ85BBkFtn1GcuGsFh23L9LVWgzAjNDb6RCG3f5jsDu-nuwMozgSrHB_wBAtFaJm2fN2BTXQ6c_CJkDmJVeKwdY134uQJNPDynIUPkBXOXiM8Er7ZBfUEh0Uvk0CZOzk327YgoqApH-mLjt3OXp0nurc0T7-N_iW2TSFXO5bJd"
+    },
+    {
+      "year": 2020,
+      "authors": "任洪民;邓亚羚;张金莲;叶先文;夏澜婷;刘敏敏;刘颖",
+      "title": "药用黄精炮制的历史沿革、化学成分及药理作用研究进展",
+      "venue": "中国中药杂志",
+      "link": "https://link.cnki.net/doi/10.19540/j.cnki.cjcmm.20200522.601"
+    }
+  ],
+  "news": [],
+  "joinUs": {
+    "message": "课题组常年招收中药学硕士研究生，欢迎对中药复方、炮制原理与中药药剂方向感兴趣的同学报考咨询。联系邮箱：yexianwen@jxutcm.edu.cn，或通过 ORCID / 知网作者主页了解课题组的研究工作。"
+  }
+}
