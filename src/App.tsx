@@ -5,6 +5,7 @@ import Research from './pages/Research'
 import Publications from './pages/Publications'
 import Team from './pages/Team'
 import News from './pages/News'
+import Platform from './pages/Platform'
 import { DataProvider, useData } from './data/DataContext'
 import EditToolbar from './components/EditToolbar'
 import Petals from './components/Petals'
@@ -21,6 +22,7 @@ function Shell() {
           <Route path="/publications" element={<Publications />} />
           <Route path="/team" element={<Team />} />
           <Route path="/news" element={<News />} />
+          <Route path="/platform" element={<Platform />} />
         </Route>
       </Routes>
       <EditToolbar />

@@ -172,6 +172,33 @@ export default function Home() {
         </div>
       </section>
 
+      {/* 分析平台 */}
+      <section className="border-t border-white/60">
+        <div className="max-w-6xl mx-auto px-4 py-20">
+          <p className="text-gold text-xs tracking-[0.35em] mb-2 font-medium">PLATFORM</p>
+          <div className="flex items-end justify-between mb-8">
+            <h2 className="font-serif font-bold text-3xl">分析平台</h2>
+            <Link to="/platform" className="text-sm text-gold hover:underline">
+              了解平台 →
+            </Link>
+          </div>
+          <div className="grid gap-6 md:grid-cols-2">
+            <div className="glass-card rounded-xl p-6">
+              <h3 className="font-serif font-bold text-xl">NetMedScope</h3>
+              <p className="mt-3 text-sm text-ink/70 leading-6">
+                网络邻近度、分离度与模块定位的可视化工作台，本地运行，支持 Entrez 与 gene symbol。
+              </p>
+            </div>
+            <div className="glass-card rounded-xl p-6">
+              <h3 className="font-serif font-bold text-xl">Network Medicine Analysis Platform</h3>
+              <p className="mt-3 text-sm text-ink/70 leading-6">
+                邻近度、子网络、GSEA、QSAR 与分子对接合一的离线桌面程序，Windows 免安装。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* 最新动态 */}
       <section className="relative border-t border-white/60 overflow-hidden">
         <Bubbles />

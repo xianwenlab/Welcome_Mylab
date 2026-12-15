@@ -7,6 +7,7 @@ const navItems = [
   { to: '/research', label: '研究方向' },
   { to: '/publications', label: '论文发表' },
   { to: '/team', label: '团队成员' },
+  { to: '/platform', label: '分析平台' },
   { to: '/news', label: '新闻动态' },
 ]
 
