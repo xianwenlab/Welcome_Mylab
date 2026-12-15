@@ -8,8 +8,8 @@ const platforms = [
       '本地运行，不需要写代码',
       'Entrez 与 gene symbol 自动识别',
     ],
-    link: 'https://github.com/xianwenlab',
-    linkLabel: '课题组 GitHub',
+    link: 'https://github.com/xianwenlab/netmedscope',
+    linkLabel: 'GitHub 仓库',
   },
   {
     name: 'Network Medicine Analysis Platform',
